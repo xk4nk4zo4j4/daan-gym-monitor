@@ -1,1 +1,8 @@
-{"gym": {"current": 34, "max": 80}, "timestamp": "2026-12-17T07:13:41+08:00", "open": true}
+{
+  "gym": {
+    "current": 34,
+    "max": 80
+  },
+  "timestamp": "2026-12-17T07:13:41+08:00",
+  "open": false
+}
